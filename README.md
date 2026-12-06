@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username. -->
+<!-- Replace torkanstudio with your actual GitHub username. -->
 <!-- Upload the generated banner to this repository at assets/torkan-github-banner.png -->
 <img src="assets/torkan-github-banner.png" alt="Torkan Studio — Building Ideas Into Digital Experiences" width="100%" />
 
@@ -76,19 +76,19 @@ I work across the web development process — from shaping the visual interface 
 
 ## 📊 GitHub Overview
 
-<!-- These cards populate automatically after you replace YOUR_GITHUB_USERNAME. -->
+<!-- These cards populate automatically after you replace torkanstudio. -->
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=080b14&title_color=9673ff&icon_color=62e2e4&text_color=e6eaf2&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=080b14&title_color=9673ff&text_color=e6eaf2" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=torkanstudio&show_icons=true&hide_border=true&bg_color=080b14&title_color=9673ff&icon_color=62e2e4&text_color=e6eaf2&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=torkanstudio&layout=compact&hide_border=true&bg_color=080b14&title_color=9673ff&text_color=e6eaf2" alt="Most used languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=080b14&ring=9673ff&fire=62e2e4&currStreakLabel=9673ff&sideLabels=e6eaf2&currStreakNum=e6eaf2&sideNums=e6eaf2&dates=9aa4b2" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=torkanstudio&hide_border=true&background=080b14&ring=9673ff&fire=62e2e4&currStreakLabel=9673ff&sideLabels=e6eaf2&currStreakNum=e6eaf2&sideNums=e6eaf2&dates=9aa4b2" alt="GitHub contribution streak" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=080b14&color=e6eaf2&line=9673ff&point=62e2e4&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=torkanstudio&bg_color=080b14&color=e6eaf2&line=9673ff&point=62e2e4&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -98,7 +98,7 @@ I'm always open to meaningful collaborations, interesting challenges, and projec
 
 - **Website:** [torkanstudio.ir](https://torkanstudio.ir)
 - **Email:** [torkanstudio@gmail.com](mailto:torkanstudio@gmail.com)
-- **GitHub:** [github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- **GitHub:** [github.com/torkanstudio](https://github.com/torkanstudio)
 
 <div align="center">
 
