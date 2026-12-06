@@ -2,7 +2,7 @@
 
 <!-- Replace torkanstudio with your actual GitHub username. -->
 <!-- Upload the generated banner to this repository at assets/torkan-github-banner.png -->
-<img src="assets/torkan-github-banner.png" alt="Torkan Studio — Building Ideas Into Digital Experiences" width="100%" />
+<img src="assets/torkan-github-banner.webp" alt="Torkan Studio — Building Ideas Into Digital Experiences" width="100%" />
 
 # Mohammad Hossein Torkan
 
@@ -79,8 +79,8 @@ I work across the web development process — from shaping the visual interface 
 <!-- These cards populate automatically after you replace torkanstudio. -->
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=torkanstudio&show_icons=true&hide_border=true&bg_color=080b14&title_color=9673ff&icon_color=62e2e4&text_color=e6eaf2&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=torkanstudio&layout=compact&hide_border=true&bg_color=080b14&title_color=9673ff&text_color=e6eaf2" alt="Most used languages" />
+<!--<img height="165" src="https://github-readme-stats.vercel.app/api?username=torkanstudio&show_icons=true&hide_border=true&bg_color=080b14&title_color=9673ff&icon_color=62e2e4&text_color=e6eaf2&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=torkanstudio&layout=compact&hide_border=true&bg_color=080b14&title_color=9673ff&text_color=e6eaf2" alt="Most used languages" />-->
 
 <br />
 
@@ -88,7 +88,7 @@ I work across the web development process — from shaping the visual interface 
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=torkanstudio&bg_color=080b14&color=e6eaf2&line=9673ff&point=62e2e4&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
+<!--<img src="https://github-readme-activity-graph.vercel.app/graph?username=torkanstudio&bg_color=080b14&color=e6eaf2&line=9673ff&point=62e2e4&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />-->
 
 </div>
 
