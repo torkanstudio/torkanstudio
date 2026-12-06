@@ -99,7 +99,7 @@ I'm always interested in creative ideas, exciting projects, and opportunities to
 <p align="center">
 <a href="https://torkanstudio.ir">Website</a> •
 <a href="mailto:torkanstudio@gmail.com">Email</a> •
-<a href="https://github.com/YOUR_USERNAME">GitHub</a>
+<a href="https://github.com/torkanstudio">GitHub</a>
 </p>
 
 ---
