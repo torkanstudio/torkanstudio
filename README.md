@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+سلام به همگی 👋
 <!--
 **torkanstudio/torkanstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
